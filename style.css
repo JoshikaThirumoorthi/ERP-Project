@@ -1,0 +1,301 @@
+@page {
+            size: A4;
+            margin: 0;
+        }
+        
+        * {
+            box-sizing: border-box;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        body {
+            font-family: "Times New Roman", Times, serif; 
+            margin: 0;
+            background-color: #555; 
+        }
+
+        .page {
+            width: 200mm;
+            height: 297mm;
+            background: white;
+            padding: 10mm 15mm;
+            margin: 20px auto;
+            position: relative;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden; 
+        }
+
+        /* --- WATERMARK --- */
+        
+        .watermark {
+            position: absolute;
+            top: 50%;
+            left: 60%;
+            transform: translate(-50%, -50%);
+            width: 80%;
+            height: auto;
+            opacity: 0.1; 
+            z-index: 0;
+            pointer-events: none;
+            
+        }
+
+        .watermark img {
+            width: 70%;
+        }
+
+        /* --- HEADER SECTION --- */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            border-bottom: 1px solid #000;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .header-left {
+            width: 30%;
+            padding-top: 20px;
+            
+        }
+        
+        .header-center {
+            width: 100%;
+            text-align: left;
+            font-family: 'Times New Roman', Times, serif; 
+            font-size: 15px;
+            font-weight: bold;
+            line-height: 1.3;
+            margin-right: 50px;
+
+
+            
+        }
+
+        .company-title {
+            color: #0056b3; 
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: underline;
+            word-spacing: 10px;
+            z-index: 3;
+            text-align: justify;
+            
+           
+            
+        }
+
+        .address-orange {
+            color: #ff6600; 
+        }
+
+        .contact-blue {
+            color: #0000FF; 
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        .Phone{
+            color: #ff6600;
+        }
+
+        .header-right {
+            
+            display: flex;
+            gap: 1px;
+            margin-right: 2px;
+            text-align: center;
+            box-sizing: border-box;
+            margin-top: 15px;
+            margin-right: 33px;
+            
+        }
+
+        .header-right img {
+            max-width: 90px;
+            width: 100%;
+            border: solid 3px black;
+            z-index: 10;
+        }
+
+        /* --- CONTENT LAYOUT --- */
+        .content {
+            flex-grow: 1;
+            position: relative;
+            z-index: 1; 
+            font-size: 11pt;
+        }
+
+        /* Info Header (Quote No / Date) */
+        .info-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            font-size: 10pt;
+            font-family: Arial, sans-serif;
+            margin-bottom: 20px;
+        }
+
+        .recipient-block {
+            margin-bottom: 50px;
+            font-size: 11pt;
+            line-height: 1.4;
+        }
+
+        .subject {
+            margin-left: 20px;
+            font-weight: bold;
+            text-decoration: underline;
+            margin-bottom: 20px;
+            font-size: 12pt;
+        }
+
+        .letter-body {
+            text-align: left;
+            line-height: 1.6;
+        }
+
+        .letter-body p {
+            text-align: left;
+            margin-bottom: 15px;
+            word-spacing: 2px;
+
+
+        }
+
+        #sign{
+            margin-top: 50px;
+        }
+
+        
+
+        #thanks{
+            font-weight: normal;
+        }
+
+        /* --- TABLES --- */
+        .custom-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 15px;
+            height: 60px;
+
+        }
+
+        .custom-table th, .custom-table td {
+            border: 1px solid black; 
+            padding: 5px;
+            vertical-align: top;
+        }
+
+        .custom-table th {
+            color: #0056b3;
+            text-align: center;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .desc-list {
+            list-style: none;
+            padding-left: 15px;;
+            margin: 0;
+        }
+
+        .desc-list li {
+            padding-left: 15px;
+            position: relative;
+            margin-bottom: 2px;
+        }
+
+        .desc-list li::before {
+            content: "➢";
+            position: absolute;
+            left: 0;
+            font-size: 8pt;
+        }
+
+        /* --- TERMS PAGE --- */
+        .terms-table td {
+            border: none;
+            padding: 5px 0;
+            vertical-align: top;
+        }
+        
+        .terms-label {
+            width: 30%;
+            font-weight: normal;
+        }
+
+        /* --- SIGNATORY --- */
+        .signatory-box {
+            margin-top: 40px;
+            font-size: 10pt;
+            font-weight: bold;
+        }
+
+        .signatory-right {
+            float: right; 
+        }
+
+        /* --- FOOTER --- */
+       .footer-line {
+    border-top: 4px solid #470404c9; 
+    margin-bottom: 5px;
+}
+.footer-line2{
+    border-top:2px solid rgb(99, 25, 25);
+    margin-top:-4px;
+}
+
+.footer-text {
+    color: #ff5500;
+    font-weight: bold;
+    font-size: 16px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.footer-web {
+    color: black;
+    font-weight: bold;
+    font-size: 10pt;
+    text-align: center;
+}
+
+.page-number {
+    font-size: 15px;
+    margin-top: 25px;
+    text-align: center;
+}
+        
+        
+
+        /* --- IMAGES PLACEHOLDERS --- */
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* PRINT MEDIA QUERY */
+        @media print {
+            body { background: none; }
+            .page { 
+                margin: 0; 
+                border: none; 
+                box-shadow: none; 
+                page-break-after: always;
+            }
+        }
+         
+        .gst{
+            color: #ff6600;
+        }
